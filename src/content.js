@@ -11,10 +11,10 @@ const siteContent = {
   tagline: "Fresh-baked breads, flaky pastries, and handcrafted desserts. Made from scratch every morning.",
 
   address: {
-    street: "1234 Pleasant Grove Blvd",
+    street: "1234 Roseville Rd.",
     city: "Roseville, CA 95747",
   },
-  phone: "(916) 555-0220",
+  phone: "(916) 832-0195",
 
   hours: {
     weekday: { days: "Tuesday to Friday", time: "6:00 am to 5:00 pm" },
@@ -109,7 +109,7 @@ const siteContent = {
   ],
 
   orderDoordashUrl: "#",
-  orderPhoneUrl: "tel:9165550220",
+  orderPhoneUrl: "tel:9168320195",
 };
 
 export default siteContent;
